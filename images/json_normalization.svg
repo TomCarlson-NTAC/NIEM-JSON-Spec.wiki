@@ -14,7 +14,7 @@
 </g>
 <!-- dateObj -->
 <g id="node1" class="node"><title>dateObj</title>
-<polygon fill="#dddddd" stroke="black" points="871,-202.5 681,-202.5 681,-91.5 871,-91.5 871,-202.5"/>
+<polygon fill="#dddddd" stroke="black" stroke-dasharray="5,2" points="871,-202.5 681,-202.5 681,-91.5 871,-91.5 871,-202.5"/>
 <text text-anchor="start" x="690" y="-185.3" font-family="Times,serif" font-size="14.00">&quot;nc:Date&quot;: {</text>
 <text text-anchor="start" x="690" y="-167.8" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&quot;rdf:value&quot;: {</text>
 <text text-anchor="start" x="690" y="-150.8" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;@value&quot;: &quot;1978&#45;01&#45;01&quot;,</text>
@@ -65,7 +65,7 @@
 </g>
 <!-- unitObj -->
 <g id="node2" class="node"><title>unitObj</title>
-<polygon fill="#dddddd" stroke="black" points="859,-331.5 693,-331.5 693,-220.5 859,-220.5 859,-331.5"/>
+<polygon fill="#dddddd" stroke="black" stroke-dasharray="5,2" points="859,-331.5 693,-331.5 693,-220.5 859,-220.5 859,-331.5"/>
 <text text-anchor="start" x="702" y="-314.3" font-family="Times,serif" font-size="14.00">&quot;unece:TimeUnitCode&quot;: {</text>
 <text text-anchor="start" x="702" y="-296.8" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&quot;rdf:value&quot;: {</text>
 <text text-anchor="start" x="702" y="-279.8" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;@value&quot;: &quot;ANN&quot;,</text>
@@ -80,7 +80,7 @@
 </g>
 <!-- decimalValueObj -->
 <g id="node3" class="node"><title>decimalValueObj</title>
-<polygon fill="#dddddd" stroke="black" points="871.5,-460.5 680.5,-460.5 680.5,-349.5 871.5,-349.5 871.5,-460.5"/>
+<polygon fill="#dddddd" stroke="black" stroke-dasharray="5,2" points="871.5,-460.5 680.5,-460.5 680.5,-349.5 871.5,-349.5 871.5,-460.5"/>
 <text text-anchor="start" x="690" y="-443.3" font-family="Times,serif" font-size="14.00">&quot;nc:MeasureDecimalValue&quot;: {</text>
 <text text-anchor="start" x="690" y="-425.8" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&quot;rdf:value&quot;: {</text>
 <text text-anchor="start" x="690" y="-408.8" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&#160;&#160;&#160;&#160;&quot;@value&quot;: &quot;42.5&quot;,</text>
