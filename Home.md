@@ -380,6 +380,6 @@ Let's look at each of the applicable properties from the example:
 }
 ```
 
-## Flow Diagram
+## Normalization Diagram
 
-[[images/json.svg]]
+[[images/json_normalization.svg]]
