@@ -382,4 +382,10 @@ Let's look at each of the applicable properties from the example:
 
 ## Normalization Diagram
 
+### Left-to-Right
+
 [[images/json_normalization.svg]]
+
+### Top-Down
+
+[[images/json_normalization_td.svg]]
