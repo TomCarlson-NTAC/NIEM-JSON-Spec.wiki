@@ -384,8 +384,14 @@ Let's look at each of the applicable properties from the example:
 
 ### Left-to-Right
 
-[[images/json_normalization.svg]]
+- [Left-to-Right Normalization (SVG)](images/json_normalization_ext_context.svg)
+- [Left-to-Right Normalization (PNG)](images/json_normalization_ext_context.png)
+
+[[images/json_normalization_ext_context.svg]]
 
 ### Top-Down
 
-[[images/json_normalization_td.svg]]
+- [Top-Down Normalization (SVG)](images/json_normalization_ext_context_td.svg)
+- [Top-Down Normalization (PNG)](images/json_normalization_ext_context_td.png)
+
+[[images/json_normalization_ext_context_td.svg]]
