@@ -1,0 +1,142 @@
+digraph jsonnorm {
+
+rankdir="TD";
+
+dateObj [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD ALIGN="left">"nc:Date": {</TD></TR>
+<TR><TD ALIGN="left">    "rdf:value": {</TD></TR>
+<TR><TD ALIGN="left">        "@value": "1978-01-01",</TD></TR>
+<TR><TD ALIGN="left">        "@type": "xs:date"</TD></TR>
+<TR><TD ALIGN="left">    }</TD></TR>
+<TR><TD ALIGN="left">}</TD></TR>
+</TABLE>
+>, shape="box", style="filled,dashed", fillcolor="#ffdddd"];
+
+unitObj [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD ALIGN="left">"unece:TimeUnitCode": {</TD></TR>
+<TR><TD ALIGN="left">    "rdf:value": {</TD></TR>
+<TR><TD ALIGN="left">        "@value": "ANN",</TD></TR>
+<TR><TD ALIGN="left">        "@type": "xs:token"</TD></TR>
+<TR><TD ALIGN="left">    }</TD></TR>
+<TR><TD ALIGN="left">}</TD></TR>
+</TABLE>
+>, shape="box", style="filled,dashed", fillcolor="#ddffdd"];
+
+decimalValueObj [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD ALIGN="left">"nc:MeasureDecimalValue": {</TD></TR>
+<TR><TD ALIGN="left">    "rdf:value": {</TD></TR>
+<TR><TD ALIGN="left">        "@value": "42.5",</TD></TR>
+<TR><TD ALIGN="left">        "@type": "xs:decimal"</TD></TR>
+<TR><TD ALIGN="left">    }</TD></TR>
+<TR><TD ALIGN="left">}</TD></TR>
+</TABLE>
+>, shape="box", style="filled,dashed", fillcolor="#ddddff"];
+
+jsonLdObj [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD>Fully Compliant JSON-LD</TD></TR><TR><TD ALIGN="left">{</TD></TR>
+<TR><TD ALIGN="left">    "@context": {</TD></TR>
+<TR><TD ALIGN="left">        "nc": "http://release.niem.gov/niem/niem-core/5.0/#",</TD></TR>
+<TR><TD ALIGN="left">        "unece": "http://release.niem.gov/niem/codes/unece_rec20/5.0/#",</TD></TR>
+<TR><TD ALIGN="left">        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",</TD></TR>
+<TR><TD ALIGN="left">        "xs": "http://www.w3.org/2001/XMLSchema#"</TD></TR>
+<TR><TD ALIGN="left">    },</TD></TR>
+<TR><TD ALIGN="left">    "nc:Person": {</TD></TR>
+<TR><TD ALIGN="left">        "nc:PersonAgeMeasure": {</TD></TR>
+<TR><TD ALIGN="left" PORT="value" BGCOLOR="#ddddff">            "nc:MeasureDecimalValue": {</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddddff">                "rdf:value": {</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddddff">                    "@value": "42.5",</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddddff">                    "@type": "xs:decimal"</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddddff">                }</TD></TR>
+<TR><TD ALIGN="left">            },</TD></TR>
+<TR><TD ALIGN="left" PORT="unit" BGCOLOR="#ddffdd">            "unece:TimeUnitCode": {</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddffdd">                "rdf:value": {</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddffdd">                    "@value": "ANN",</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddffdd">                    "@type": "xs:token"</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddffdd">                }</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ddffdd">            }</TD></TR>
+<TR><TD ALIGN="left">        },</TD></TR>
+<TR><TD ALIGN="left">        "nc:PersonBirthDate": {</TD></TR>
+<TR><TD ALIGN="left" PORT="date" BGCOLOR="#ffdddd">            "nc:Date": {</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ffdddd">                "rdf:value": {</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ffdddd">                    "@value": "1978-01-01",</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ffdddd">                    "@type": "xs:date"</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ffdddd">                }</TD></TR>
+<TR><TD ALIGN="left" BGCOLOR="#ffdddd">            }</TD></TR>
+<TR><TD ALIGN="left">        }</TD></TR>
+<TR><TD ALIGN="left">    }</TD></TR>
+<TR><TD ALIGN="left">}</TD></TR>
+</TABLE>
+>, shape="plaintext", style="filled", fillcolor="#dddddd"];
+
+jsonObj [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD>Simple JSON</TD></TR>
+<TR><TD ALIGN="left">{</TD></TR>
+<TR><TD ALIGN="left">    "person": {</TD></TR>
+<TR><TD ALIGN="left">        "age": {</TD></TR>
+<TR><TD ALIGN="left" PORT="value" BGCOLOR="#ddddff">            "decimalValue": 42.5,</TD></TR>
+<TR><TD ALIGN="left" PORT="unit" BGCOLOR="#ddffdd">            "unit": "ANN"</TD></TR>
+<TR><TD ALIGN="left">        },</TD></TR>
+<TR><TD ALIGN="left">        "birth": {</TD></TR>
+<TR><TD ALIGN="left" PORT="date" BGCOLOR="#ffdddd">            "date": "1978-01-01"</TD></TR>
+<TR><TD ALIGN="left">        }</TD></TR>
+<TR><TD ALIGN="left">    }</TD></TR>
+<TR><TD ALIGN="left">}</TD></TR>
+</TABLE>
+>, shape="plaintext", style="filled", fillcolor="#dddddd"];
+
+contextObj [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD>External Context Document</TD></TR>
+<TR><TD ALIGN="left">{</TD></TR>
+<TR><TD ALIGN="left">    "nc": "http://release.niem.gov/niem/niem-core/5.0/#",</TD></TR>
+<TR><TD ALIGN="left">    "unece": "http://release.niem.gov/niem/codes/unece_rec20/5.0/#",</TD></TR>
+<TR><TD ALIGN="left">    "person": "nc:Person",</TD></TR>
+<TR><TD ALIGN="left">    "age": "nc:PersonAgeMeasure",</TD></TR>
+<TR><TD ALIGN="left" PORT="value" BGCOLOR="#ddddff">    "decimalValue": "nc:MeasureDecimalValue",</TD></TR>
+<TR><TD ALIGN="left" PORT="unit" BGCOLOR="#ddffdd">    "unit": "unece:TimeUnitCode",</TD></TR>
+<TR><TD ALIGN="left">    "birth": "nc:PersonBirthDate",</TD></TR>
+<TR><TD ALIGN="left" PORT="date" BGCOLOR="#ffdddd">    "date": "nc:Date"</TD></TR>
+<TR><TD ALIGN="left">}</TD></TR>
+</TABLE>
+>, shape="box", style="filled,dashed", fillcolor="#dddddd"];
+
+compactJsonLdObj1 [label=<
+<TABLE BORDER="0" CELLBORDER="0" CELLPADDING="1" CELLSPACING="0" >
+<TR><TD COLSPAN="2">Compact JSON-LD</TD></TR>
+<TR><TD ALIGN="left" COLSPAN="2">{</TD></TR>
+<TR><TD ALIGN="left" COLSPAN="2">    "@context": {</TD></TR>
+<TR><TD ALIGN="left" COLSPAN="2">        "nc": "http://release.niem.gov/niem/niem-core/5.0/#",</TD></TR>
+<TR><TD ALIGN="left" COLSPAN="2">        "unece": "http://release.niem.gov/niem/codes/unece_rec20/5.0/#"</TD></TR>
+<TR><TD ALIGN="left" COLSPAN="2">    },</TD></TR>
+<TR><TD ALIGN="left">    "nc:Person": {</TD><TD>                                        </TD></TR>
+<TR><TD ALIGN="left">        "nc:PersonAgeMeasure": {</TD><TD></TD></TR>
+<TR><TD ALIGN="left" PORT="value" BGCOLOR="#ddddff">            "nc:MeasureDecimalValue": 42.5</TD><TD></TD></TR>
+<TR><TD ALIGN="left" PORT="unit" BGCOLOR="#ddffdd">            "unece:TimeUnitCode": "ANN",</TD><TD></TD></TR>
+<TR><TD ALIGN="left">        },</TD><TD></TD></TR>
+<TR><TD ALIGN="left">        "nc:PersonBirthDate": {</TD><TD></TD></TR>
+<TR><TD ALIGN="left" PORT="date" BGCOLOR="#ffdddd">            "nc:Date": "1978-01-01"</TD><TD></TD></TR>
+<TR><TD ALIGN="left">        }</TD><TD></TD></TR>
+<TR><TD ALIGN="left">    }</TD><TD></TD></TR>
+<TR><TD ALIGN="left">}</TD><TD></TD></TR>
+</TABLE>
+>, shape="plaintext", style="filled", fillcolor="#dddddd"];
+
+jsonObj:value:e -> contextObj:value:w [color="#0000ff"];
+contextObj:value:e -> compactJsonLdObj1:value:w [color="#0000ff"];
+compactJsonLdObj1:value:e -> decimalValueObj ->jsonLdObj:value:w [color="#0000ff"];
+
+
+jsonObj:unit:e -> contextObj:unit:w [color="#00cc00"]
+contextObj:unit:e -> compactJsonLdObj1:unit:w [color="#00cc00"];
+compactJsonLdObj1:unit:e -> unitObj ->jsonLdObj:unit:w [color="#00cc00"];
+
+jsonObj:date:e -> contextObj:date:w [color="#ff0000"]
+contextObj:date:e -> compactJsonLdObj1:date:w [color="#ff0000"];
+compactJsonLdObj1:date:e -> dateObj ->jsonLdObj:date:w [color="#ff0000"];
+
+}
