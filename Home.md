@@ -380,18 +380,23 @@ Let's look at each of the applicable properties from the example:
 }
 ```
 
-## Normalization Diagram
+## Normalization Process Diagram
 
 ### Left-to-Right
 
-- [Left-to-Right Normalization (SVG)](images/json_normalization_ext_context.svg)
-- [Left-to-Right Normalization (PNG)](images/json_normalization_ext_context.png)
+- [Left-to-Right Normalization (SVG)](images/json_normalization_ext_context_compact.svg)
+- [Left-to-Right Normalization (PNG)](images/json_normalization_ext_context_compact.png)
 
-[[images/json_normalization_ext_context.svg]]
+[[images/json_normalization_ext_context_compact.svg]]
 
 ### Top-Down
 
-- [Top-Down Normalization (SVG)](images/json_normalization_ext_context_td.svg)
-- [Top-Down Normalization (PNG)](images/json_normalization_ext_context_td.png)
+- [Top-Down Normalization (SVG)](images/json_normalization_ext_context_td_compact_alternating.svg)
+- [Top-Down Normalization (PNG)](images/json_normalization_ext_context_td_compact_alternating.png)
 
 [[images/json_normalization_ext_context_td.svg]]
+
+- [Top-Down Normalization (SVG)](images/json_normalization_ext_context_td_compact_alternating2.svg)
+- [Top-Down Normalization (PNG)](images/json_normalization_ext_context_td_compact_alternating2.png)
+
+[[images/json_normalization_ext_context_td2.svg]]
